@@ -8,23 +8,23 @@
     },
     "quiz": {
       "state": {
-        ".read": "auth != null && root.child('config/hostKey').exists() && root.child('hosts').child(auth.uid).val() === root.child('config/hostKey').val()",
-        ".write": "auth != null && root.child('config/hostKey').exists() && root.child('hosts').child(auth.uid).val() === root.child('config/hostKey').val()"
+        ".read": "auth != null",
+        ".write": "auth != null"
       },
       "live": {
         ".read": true,
-        ".write": "auth != null && root.child('config/hostKey').exists() && root.child('hosts').child(auth.uid).val() === root.child('config/hostKey').val()"
+        ".write": "auth != null"
       },
       "answers": {
         ".read": true,
-        ".write": "auth != null && root.child('config/hostKey').exists() && root.child('hosts').child(auth.uid).val() === root.child('config/hostKey').val()",
+        ".write": "auth != null",
         "$qid": { "$team": { ".write": true } }
       }
     },
     "teams": { ".read": true, ".write": true },
     "pins": {
-      ".read": "auth != null && root.child('config/hostKey').exists() && root.child('hosts').child(auth.uid).val() === root.child('config/hostKey').val()",
-      ".write": "auth != null && root.child('config/hostKey').exists() && root.child('hosts').child(auth.uid).val() === root.child('config/hostKey').val()",
+      ".read": "auth != null",
+      ".write": "auth != null",
       "$team": {
         ".write": "!data.exists()",
         "$pin": {
@@ -35,7 +35,7 @@
     },
     "session": {
       ".read": true,
-      ".write": "auth != null && root.child('config/hostKey').exists() && root.child('hosts').child(auth.uid).val() === root.child('config/hostKey').val()"
+      ".write": "auth != null"
     }
   }
 }

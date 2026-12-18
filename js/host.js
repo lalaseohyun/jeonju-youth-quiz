@@ -70,7 +70,11 @@ function startAuth() {
       return;
     }
     S.uid = user.uid;
-    if (await isHost()) startHost(); else { S.auth = 'key'; draw(); }
+    // 암호 없이 입장: 규칙이 익명 로그인한 브라우저에 진행 권한을 준다(database.rules.json).
+    if (await isHost()) { startHost(); return; }
+    S.auth = 'error';
+    S.authError = '진행 권한을 확인하지 못했습니다. Firebase 콘솔 > Realtime Database > 규칙 탭에 database.rules.json을 게시했는지 확인해 주세요.';
+    draw();
   });
 }
 
