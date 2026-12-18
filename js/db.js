@@ -3,7 +3,7 @@ import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/fireba
 import {
   getDatabase, ref, child, set, update, get, onValue, goOffline, goOnline
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js';
-import { FIREBASE } from './config.js';
+import { FIREBASE } from './config.js?v=12181458';
 
 export const configured =
   !Object.values(FIREBASE).some(v => !v || String(v).includes('YOUR_'));

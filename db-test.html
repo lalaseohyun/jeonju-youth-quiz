@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>db.js 쓰기·재조회 점검</title>
-<link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/tokens.css?v=12181458">
+<link rel="stylesheet" href="css/base.css?v=12181458">
 <style>
   main { max-width: 720px; margin: 0 auto; padding: 24px 16px; }
   h1 { font-size: 20px; margin: 0 0 4px; }
@@ -49,7 +49,7 @@
 <script type="module">
 import {
   configured, safeWrite, read, onConnection, onQueueChange, queueSize, clearQueue, setOffline, setOnline
-} from './js/db.js';
+} from './js/db.js?v=12181458';
 
 const $ = id => document.getElementById(id);
 const log = (text, cls = 'info') => {

@@ -1,6 +1,6 @@
 // join.js — 조 선택 + PIN 입장 처리
-import { EVENT } from './config.js';
-import { safeWrite, read } from './db.js';
+import { EVENT } from './config.js?v=12181458';
+import { safeWrite, read } from './db.js?v=12181458';
 
 const KEY = 'lq:team';
 

@@ -2,13 +2,13 @@
 import {
   getAuth, onAuthStateChanged, signInAnonymously
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
-import { EVENT } from './config.js';
-import { QUESTIONS } from './questions.js';
-import { app as fbApp, configured, safeWrite, read, watch, onConnection } from './db.js';
-import { deriveLive, normalizeState, INITIAL_STATE } from './derive.js';
-import { rank, realAnswers } from './score.js';
-import { teamList } from './join.js';
-import { h, batcher, paragraphs, MARKS } from './dom.js';
+import { EVENT } from './config.js?v=12181458';
+import { QUESTIONS } from './questions.js?v=12181458';
+import { app as fbApp, configured, safeWrite, read, watch, onConnection } from './db.js?v=12181458';
+import { deriveLive, normalizeState, INITIAL_STATE } from './derive.js?v=12181458';
+import { rank, realAnswers } from './score.js?v=12181458';
+import { teamList } from './join.js?v=12181458';
+import { h, batcher, paragraphs, MARKS } from './dom.js?v=12181458';
 
 const root = document.getElementById('app');
 const TEAMS = teamList();

@@ -1,8 +1,8 @@
 // team.js — 참가자 화면
-import { EVENT } from './config.js';
-import { configured, safeWrite, watch, onConnection, onQueueChange, clearQueue } from './db.js';
-import { teamList, getSavedTeam, saveTeam, clearTeam, claimTeam, setPin, checkPin } from './join.js';
-import { h, batcher, paragraphs, MARKS } from './dom.js';
+import { EVENT } from './config.js?v=12181458';
+import { configured, safeWrite, watch, onConnection, onQueueChange, clearQueue } from './db.js?v=12181458';
+import { teamList, getSavedTeam, saveTeam, clearTeam, claimTeam, setPin, checkPin } from './join.js?v=12181458';
+import { h, batcher, paragraphs, MARKS } from './dom.js?v=12181458';
 
 const app = document.getElementById('app');
 const TEAMS = teamList();
